@@ -145,7 +145,7 @@ The md5 values agree with those recorded in the decision log at evaluation time 
 
 ## Not yet available
 
-- The weights are not attached yet: they are added with release v1.0.0, and the Zenodo DOI is written here and in the paper once the archive exists.
+- The weights are attached to release v1.0.0. The Zenodo DOI is added here and in the paper once the archive exists.
 - The small d4 and d2 students distilled from the four teachers (decision log, D209) are still training. Their row in Table 1 is empty; their weights and predictions will be added in a later release, and d4 is tested only if it is adopted on validation.
 - Extra seeds of the small students (still training) are not part of this release.
 - The baseline (Retsinas et al.): its code and weights belong to its authors and are not redistributed here. Only our scoring wrappers and its per-line outputs under our scorer are included.

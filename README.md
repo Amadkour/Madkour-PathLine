@@ -1,5 +1,7 @@
 # Madkour-PathLine
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25659644.svg)](https://doi.org/10.5281/zenodo.25659644)
+
 Code, decision log, models and per-line predictions for the paper *Compact convolution-only handwriting recognition by summing over two-dimensional reading paths* (A. H. Madkour, submitted to Scientific Reports).
 
 ## The method
@@ -110,7 +112,7 @@ The `norm`, `block  8` line prints `B-A CER +0.180 [-0.051, +0.396] P 0.1240 | W
 
 ## Released models
 
-Weights are attached to the GitHub release (not stored in git) and archived on Zenodo. Test CER is the norm CER of Table 1 of the paper (IAM test 2,915 lines, RIMES test 778 lines), one read, path-marginal decoder, right padding 64.
+Weights are attached to the GitHub release (not stored in git). Test CER is the norm CER of Table 1 of the paper (IAM test 2,915 lines, RIMES test 778 lines), one read, path-marginal decoder, right padding 64.
 
 | Model | Parameters | Test CER (%) | Weights file | md5 |
 |---|---|---|---|---|
@@ -145,7 +147,7 @@ The md5 values agree with those recorded in the decision log at evaluation time 
 
 ## Not yet available
 
-- The weights are attached to release v1.0.0. The Zenodo DOI is added here and in the paper once the archive exists.
+- The weights are attached to the GitHub release v1.0.0; the Zenodo archive of v1.0.0 holds the code, the decision log and the predictions.
 - The small d4 and d2 students distilled from the four teachers (decision log, D209) are still training. Their row in Table 1 is empty; their weights and predictions will be added in a later release, and d4 is tested only if it is adopted on validation.
 - Extra seeds of the small students (still training) are not part of this release.
 - The baseline (Retsinas et al.): its code and weights belong to its authors and are not redistributed here. Only our scoring wrappers and its per-line outputs under our scorer are included.
@@ -153,7 +155,7 @@ The md5 values agree with those recorded in the decision log at evaluation time 
 
 ## Citation
 
-See `CITATION.cff` ("Cite this repository" on GitHub). The paper reference and the DOI will be added on publication.
+See `CITATION.cff` ("Cite this repository" on GitHub). DOI of all versions: <https://doi.org/10.5281/zenodo.25659644>. The paper reference will be added on publication.
 
 ## Licence
 

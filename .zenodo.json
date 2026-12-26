@@ -1,0 +1,26 @@
+{
+  "title": "Compact convolution-only handwriting recognition by summing over two-dimensional reading paths",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Code, decision log, trained models and per-line predictions of PathLine, a convolution-only handwritten text line recogniser. PathLine keeps a two-dimensional feature map, predicts a character distribution and a move distribution in every cell, and is trained and decoded by summing over all monotonic reading paths through the map. It uses no recurrent layer, no attention, no language model and no lexicon.</p><p>The archive holds the training, evaluation, ensemble, quantisation and statistics code, the dated decision log, and the hypothesis of every reported system for every line of the IAM and RIMES test splits. The IAM and RIMES images and transcripts are not included; they are available from their owners (see the README).</p>",
+  "creators": [
+    {
+      "name": "Madkour, Ahmed Hamdy",
+      "orcid": "0000-0001-8877-4913",
+      "affiliation": "Department of Information Systems, Faculty of Computers and Information, Menofia University, Shebin El-Kom, Menofia, Egypt; Machine Intelligence Program, Faculty of Computers and Artificial Intelligence, Menoufia National University, Menoufia, Egypt"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "handwritten text recognition",
+    "offline handwriting recognition",
+    "convolutional neural network",
+    "connectionist temporal classification",
+    "two-dimensional alignment",
+    "knowledge distillation",
+    "model quantisation",
+    "IAM",
+    "RIMES"
+  ]
+}
